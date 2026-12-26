@@ -23,5 +23,3 @@ Explore a 3D city cut open like a doll's house, find all 118 elements at work in
 | `src/world` | The 3D city. Each building is a file in `src/world/sites` |
 | `src/sound` | Sound effects and the background of each place |
 | `src/ui` | The panels and the periodic table |
-
-The design is in `docs/superpowers/specs`.
